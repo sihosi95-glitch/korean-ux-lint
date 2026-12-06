@@ -1,0 +1,36 @@
+{
+  "name": "korean-ux-lint",
+  "version": "0.1.0",
+  "description": "Lint Korean UX copy (buttons, error messages, notices): spelling, spacing, tone consistency, and error-message quality.",
+  "main": "src/index.js",
+  "bin": {
+    "korean-ux-lint": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "example": "node bin/cli.js examples/messages.json"
+  },
+  "keywords": [
+    "korean",
+    "ux-writing",
+    "microcopy",
+    "lint",
+    "i18n",
+    "hangul",
+    "ux",
+    "design"
+  ],
+  "author": "Siho Lee",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sihosi95-glitch/korean-ux-lint.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
